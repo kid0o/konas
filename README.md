@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-beta-ff6a3d" alt="Status: beta">
-  <img src="https://img.shields.io/badge/version-v1-8a2be2" alt="Version v1">
+  <img src="https://img.shields.io/badge/version-1.1.0-8a2be2" alt="Version 1.1.0">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-c13fd1" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/menu-EN%20%7C%20ES%20%7C%20FR-ffc93c" alt="Menu in English, Spanish and French">
 </p>
@@ -20,7 +20,7 @@
 
 ## Contents
 
-[Features](#features) · [Install](#install) · [First steps](#first-steps) · [How to use it](#how-to-use-it) · [Updating](#updating) · [Your data](#your-data) · [Rules](#rules-and-good-to-know) · [Problems](#something-not-working) · [Report a bug](#report-a-bug)
+[Features](#features) · [Install](#install) · [First steps](#first-steps) · [How to use it](#how-to-use-it) · [Updating](#updating) · [Your data](#your-data) · [Rules](#rules-and-good-to-know) · [Credits](#credits) · [Problems](#something-not-working) · [Report a bug](#report-a-bug)
 
 ## Features
 
@@ -33,6 +33,7 @@
 | **Selling and trading** | Sell cheap skins, make trade-ups and send items to your main account |
 | **Battles** | Case battles between your own accounts |
 | **Statistics** | Spent, won, best skins and performance, for each account and overall |
+| **Drop cutscenes** | A full-screen animation when something good drops. The better the drop, the crazier it gets |
 | **Eco mode** | A tiny menu that uses less memory while you play something else |
 | **Protected skins** | Favorites, rare patterns and top floats are never sold |
 
@@ -83,6 +84,16 @@ Select the skins, set the price you want to reach and press **Review** to see th
 
 ![Statistics](docs/stats.png)
 
+### Drop cutscenes
+
+![Drop cutscene](docs/cutscene.png)
+
+When a skin worth $5,000 or more drops, or a very hard one worth less, KONAS plays a full-screen cutscene. There are five levels, and one more for drops worth $1,000,000. Click or press Escape to skip it.
+
+- **Settings > Cutscenes** turns them off, sets the lowest price and mutes the sound.
+- In **Drops**, click any skin to watch its own.
+- They do not play in eco mode.
+
 ### Eco mode
 
 <img src="docs/eco.png" width="280" align="right" alt="Eco mode menu">
@@ -113,6 +124,10 @@ Everything stays on your PC, in the `datos` folder next to the program.
 - Closing the program closes every account. Minimize it to keep them running.
 - Money, tokens and skins in the game are virtual and have no real value.
 - KONAS is made by a player. It is not affiliated with Case Clicker or Valve.
+
+## Credits
+
+The drop cutscenes come from **CCO Drop Cutscenes** by **Chicken**, adapted to the KONAS menu. The animations, 3D scenes and sound are their work. If you are the author and want something changed or removed, please open an [issue](../../issues).
 
 ## Something not working?
 
