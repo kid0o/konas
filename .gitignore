@@ -1,0 +1,10 @@
+# Sesiones de tus cuentas y archivos que crea el programa: nunca se suben
+datos/
+copias/
+extension/
+panel/
+registro.txt
+ventanas.ps1
+*.lnk
+node.exe
+*.zip
