@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-beta-ff6a3d" alt="Status: beta">
-  <img src="https://img.shields.io/badge/version-1.1.0-8a2be2" alt="Version 1.1.0">
+  <img src="https://img.shields.io/badge/version-1.4.1-8a2be2" alt="Version 1.4.1">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-c13fd1" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/menu-EN%20%7C%20ES%20%7C%20FR-ffc93c" alt="Menu in English, Spanish and French">
 </p>
@@ -78,7 +78,21 @@ Choose a case, set how many per account (`0` means no limit) and press **Open**.
 
 Select the skins, set the price you want to reach and press **Review** to see the plan before it starts. You can lose the skins you select.
 
+- Filter by **Favourites only** or **No favourites**, or click an account to pick from its skins alone.
+- **Hide accounts at today's limit** leaves out the ones with no upgrades left.
+
 ![Auto upgrade](docs/upgrade.png)
+
+### Move skins from your main
+
+- **More > Share with accounts** splits skins from your main between the other accounts, cheapest first. They can sell them, auto upgrade them or keep them. Your main never plays them.
+- **More > Send big skins** shows every expensive skin on your main, favourites included, so you can pick exactly which ones to send.
+
+KONAS checks how many skins still fit in each account (free inventory space and trades left today) and splits your selection for you. Whatever does not fit stays on your main.
+
+### Containers
+
+In **Inventory**, press **Send to a container**, pick whole weapons or single skins and give it a name. To take them out, open **More > Storage units**.
 
 ### Statistics
 
@@ -88,7 +102,7 @@ Select the skins, set the price you want to reach and press **Review** to see th
 
 ![Drop cutscene](docs/cutscene.png)
 
-When a skin worth $5,000 or more drops, or a very hard one worth less, KONAS plays a full-screen cutscene. There are five levels, and one more for drops worth $1,000,000. Click or press Escape to skip it.
+When a knife or a pair of gloves worth $5,000 or more drops, KONAS plays a full-screen cutscene. There are five levels, and one more for drops worth $1,000,000. Click or press Escape to skip it.
 
 - **Settings > Cutscenes** turns them off, sets the lowest price and mutes the sound.
 - In **Drops**, click any skin to watch its own.
